@@ -1,6 +1,8 @@
- Gradle 
+ # Gradle 
+> `Gradle`이란 Maven, Ant와 같은 Build tool이다.<br>
+> 여기서 `Build`라는 것은 Jar + external API를 컴파일하여 패키징하는 과정을 말한다.<br>
+> `Gradle`은 Java JVM 기반에서 사용 할 수 있는 오픈 소스 빌드 도구 <br>
+> Groovy 기반의 DSL(Domain Specific Language)를 사용한다.<br>
 
-> Gradle은 Java JVM 기반에서 사용 할 수 있는 오픈 소스 빌드 도구 <br>
-> Gradle Wrapper(command) -> gradlew(rapper)(linux), gradlew(rapper).bat(window) 와 같은 실행파일이 생성된다. 
+출처 : http://araikuma.tistory.com/462
 
-> 출처 : http://araikuma.tistory.com/462
