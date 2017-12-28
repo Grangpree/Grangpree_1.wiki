@@ -6,3 +6,4 @@
 
 출처 : http://araikuma.tistory.com/462
 
+자세한 설명은 `build.gradle`에 표기 되어 있다.
