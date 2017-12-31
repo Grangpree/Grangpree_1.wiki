@@ -1,5 +1,5 @@
 ## .gradle
-> 
+> artifact에 대한 정보, 그리고 gradle에 대한 버전을 관리해준다.
 
 ## .idea
 > 해당 프로젝트의 설정이 저장된다. 또한 수동이 아닌 자동으로 생성 되는 파일.<br>
@@ -42,4 +42,4 @@ rootProject.name = 'SimpleWebApplication'
 - usage : [https://github.com/github/gitignore](https://github.com/github/gitignore)<br>
 
 ## ref
-- gradle [https://docs.gradle.org/current/release-notes.html] https://docs.gradle.org/current/release-notes.html
+- gradle : [https://docs.gradle.org/current/release-notes.html](https://docs.gradle.org/current/release-notes.html)
