@@ -40,3 +40,6 @@ rootProject.name = 'SimpleWebApplication'
 ```
 ## 프로젝트 목적에 맞는 `.gitIgnore` 관리 포인트
 - usage : [https://github.com/github/gitignore](https://github.com/github/gitignore)<br>
+
+## ref
+- gradle [https://docs.gradle.org/current/release-notes.html] https://docs.gradle.org/current/release-notes.html
