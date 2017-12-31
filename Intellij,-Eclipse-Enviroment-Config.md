@@ -38,7 +38,7 @@ include 'ex2'
 // root project name
 rootProject.name = 'SimpleWebApplication'
 ```
-## 프로젝트 목적에 맞는 `.gitIgnore` 관리 포인트
+## 프로젝트 목적에 맞는 `.gitignore` 관리 포인트
 - usage : [https://github.com/github/gitignore](https://github.com/github/gitignore)<br>
 
 ## ref
