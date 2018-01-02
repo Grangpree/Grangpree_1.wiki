@@ -9,5 +9,5 @@
 자세한 설명은 `build.gradle`에 표기 되어 있다.
 
 
-#Tips for Using
+# Tips for Using
 > IntelliJ 에서 Gradle Project를 생성시 Auto-import 기능을 통해 build.gradle에 dependency를 추가하는 동작만으로 local에 library가 자동으로 추가 된다.
