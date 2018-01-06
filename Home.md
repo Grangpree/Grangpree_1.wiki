@@ -1,1 +1,3 @@
-Welcome to the Grangpree_1 wiki!
+## 1월 1주차 일정 
+
+> 1월 8일까지 마무리.
